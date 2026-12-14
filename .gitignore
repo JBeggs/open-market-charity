@@ -20,3 +20,10 @@ Homestead.yaml
 Homestead.json
 /.vagrant
 .phpunit.result.cache
+
+# Local config and IDE
+.env
+.env.*
+!.env.example
+.idea/
+.DS_Store
